@@ -1,16 +1,31 @@
-# React + Vite
+# Waitflow: Professional Waitlist Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A high-performance, space-themed waitlist landing page for early-stage founders to validate ideas and capture early traction.
 
-Currently, two official plugins are available:
+## 🚀 Tech Stack
+- **Framework**: [React 19](https://react.dev/) with [Vite](https://vite.dev/)
+- **Styling**: Vanilla CSS (Custom Design System, Ceramic Black Theme, Glassmorphism)
+- **Animations**: [Framer Motion](https://www.framer.com/motion/) & CSS Keyframes
+- **Icons**: [Lucide React](https://lucide.dev/) & Custom optimized SVGs
+- **Deployment**: [Vercel](https://vercel.com/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Key Features
+- **Ceramic Black Aesthetic**: Premium dark theme with glassmorphism and depth.
+- **Space Atmosphere**: Dynamic background with a central black hole, falling meteorites, and floating planets.
+- **Interactive Orbits**: Wider, responsive orbital icon animation featuring Notion, WhatsApp, Drive, and more.
+- **Optimized Performance**: Purged redundant code and assets for a lean, fast-loading experience.
 
-## React Compiler
+## 🛠️ Getting Started
+```bash
+# Install dependencies
+npm install
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+# Run development server
+npm run dev
 
-## Expanding the ESLint configuration
+# Build for production
+npm run build
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+Built by [Sarfaras](https://github.com/Sarfaras-Ali-Sheikh)
